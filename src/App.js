@@ -1,8 +1,8 @@
 import React from "react";
-import StudentManager from "./StudentManager";
+import LocalUserList from "./LocalUserList";
 
 function App() {
-  return <StudentManager />;
+  return <LocalUserList />;
 }
 
 export default App;
